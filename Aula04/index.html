@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio - Danillo</title>
+
+<!-- Bootstrap 4.6 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Hero background com overlay */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('./img/universodados.webp') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">DSK Danillo</a> <!--nome da navebar fixado-->
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ml-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#qualification">Qualification</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- INICIO -->
+<section id="home" class="hero">
+<div class="container">
+<h1 class="display-4">Olá, Eu sou <span class="text-primary">Danillo S Koch</span></h1>
+<h3 class="mb-3">Aluno de Análise e Desenvolvimento de Sistemas</h3>
+<p>Inicializando o 3° semestre com GitHub</p>
+<p>3° Bootstrap</p>
+<a href="#qualification" class="btn btn-primary mt-3">Cursos Estudados</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+<div class="container">
+<h2 class="text-center mb-5">Brief Introduction</h2>
+<div class="row align-items-center">
+<div class="col-md-5 text-center">
+<img src="./img/Danillo.jpg" class="img-fluid rounded shadow">
+</div>
+<div class="col-md-7">
+<p>Sou aluno do curso de Desenvolvimento (DEV) em transição de carreira. Busco novos desafios na área de tecnologia com foco em aprendizado contínuo e crescimento profissional.</p>
+<p>Tudo o que faço é pela minha família. Tenho uma filha e uma esposa maravilhosa que são minha maior motivação.</p>
+<h5 class="mt-4">No curso aprendemos:</h5>
+<span class="badge badge-primary">JavaScript</span>
+<span class="badge badge-primary">HTML</span>
+<span class="badge badge-primary">CSS</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- QUALIFICATION -->
+<section id="qualification" class="bg-light py-5">
+<div class="container">
+<h2 class="text-center mb-5">Cursos</h2>
+<div class="row">
+<div class="col-md-6">
+<h4><i class="fas fa-graduation-cap"></i> Formação</h4>
+<ul class="list-group">
+<li class="list-group-item">Desenhista Mecânico CAD - SENAI 2008</li>
+<li class="list-group-item">Técnico Automação Industrial - UniSociesc 2012</li>
+<li class="list-group-item">Engenharia Mecânica - UniSociesc (incompleto)</li>
+<li class="list-group-item">Tecnólogo Fabricação Mecânica - UniSociesc</li>
+<li class="list-group-item">Análise e Desenvolvimento de Sistemas - UniSenai 2025</li>
+</ul>
+</div>
+<div class="col-md-6">
+<h4><i class="fas fa-briefcase"></i> Experiência</h4>
+<ul class="list-group">
+<li class="list-group-item">Desenhista Layout - Krona</li>
+<li class="list-group-item">Desenhista Mecânico - Dark Caldeiraria</li>
+<li class="list-group-item">Desenhista Mecânico - InoxWerk</li>
+<li class="list-group-item">Desenhista Mecânico - Famak</li>
+<li class="list-group-item">Operador CNC - Mecânica Leme</li>
+<li class="list-group-item">Operador CNC - Schulz</li>
+<li class="list-group-item">Logística - Forma Gesso</li>
+</ul>
+</div>
+</div>
+<div class="text-center mt-5">
+<img src="./img/source.gif" class="img-fluid rounded shadow" width="350">
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+<div class="container">
+<h2 class="text-center mb-5">Contato</h2>
+<div class="row">
+<div class="col-md-5">
+<p><i class="fas fa-envelope"></i> dsk.danillo@gmail.com</p>
+<p><a href="https://github.com/dskdanillo"><i class="fab fa-github text-danger"></i> GitHub</a></p>
+<p><a href="https://www.linkedin.com"><i class="fab fa-linkedin"></i> LinkedIn</a></p>
+</div>
+<div class="col-md-7">
+<form>
+<div class="form-group">
+<input type="text" class="form-control" placeholder="Seu nome">
+</div>
+<div class="form-group">
+<input type="email" class="form-control" placeholder="Seu email">
+</div>
+<div class="form-group">
+<textarea class="form-control" rows="5" placeholder="Mensagem"></textarea>
+</div>
+<button class="btn btn-primary btn-block">Enviar</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+<p class="mb-0">© 2025 Danillo Koch</p>
+</footer>
+
+<!-- JS Bootstrap 4 -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>

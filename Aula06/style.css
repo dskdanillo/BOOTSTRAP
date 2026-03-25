@@ -1,0 +1,31 @@
+.login-box {
+  max-width: 400px;
+  width: 100%;
+  margin-top: 50px;
+}
+
+/* Logo */
+.logo {
+  max-width: 80px;
+}
+
+/* Título */
+.titulo-form {
+  background-color: #2f2a6b;
+  color: white;
+  border-radius: 0 20px 0 20px;
+  font-weight: bold;
+}
+
+/* Form */
+.fundo-form {
+  background: linear-gradient(180deg, #7f8edb, #6f7fd1);
+  border-radius: 20px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* Garantir que não tenha espaço */
+.form-signin {
+  margin-top: 0;
+}
